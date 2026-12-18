@@ -1,0 +1,42 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >> endobj
+4 0 obj << /Length 1454 >>
+stream
+BT
+/F1 20 Tf 50 730 Td (AARAV VERMA) Tj
+/F2 12 Tf 0 -20 Td (Aspiring Backend Developer | Python, MySQL, JavaScript) Tj
+/F2 10 Tf 0 -18 Td (Email: aarav.verma@example.com | GitHub: github.com/aaravverma | LinkedIn: linkedin.com/in/aaravverma) Tj
+/F1 13 Tf 0 -32 Td (PROFESSIONAL SUMMARY) Tj
+/F2 10 Tf 0 -16 Td (Computer Science graduate focused on building reliable REST APIs, normalized MySQL databases,) Tj
+/F2 10 Tf 0 -14 Td (and clean web applications using Python, JavaScript, HTML5, CSS3, Git/GitHub, and Excel.) Tj
+/F1 13 Tf 0 -28 Td (TECHNICAL SKILLS) Tj
+/F2 10 Tf 0 -16 Td (Backend & Data: Python, MySQL, REST APIs, SQL Query Optimization, Excel (PivotTables, Formulas)) Tj
+/F2 10 Tf 0 -14 Td (Frontend & Tools: HTML5, CSS3, Vanilla JavaScript, Git, GitHub, VS Code) Tj
+/F1 13 Tf 0 -28 Td (FEATURED PROJECTS) Tj
+/F2 10 Tf 0 -16 Td (1. TaskFlow REST API & Auth Service - Python, MySQL, JWT, Git) Tj
+/F2 10 Tf 0 -14 Td (2. Inventory & Sales Analytics Dashboard - Python, MySQL, Excel, JavaScript) Tj
+/F2 10 Tf 0 -14 Td (3. ShortLink URL Shortener & Click Tracker - Python, MySQL, Base62) Tj
+/F2 10 Tf 0 -14 Td (4. Developer Expense & CSV Tracker - HTML5, CSS3, Vanilla JS, Excel Export) Tj
+/F1 13 Tf 0 -28 Td (EDUCATION) Tj
+/F2 10 Tf 0 -16 Td (B.Tech in Computer Science & Engineering | National Institute of Technology | 2022 - 2026) Tj
+/F2 10 Tf 0 -14 Td (Coursework: Data Structures, Algorithms, DBMS, Operating Systems, Computer Networks) Tj
+ET
+endstream
+endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+6 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000001757 00000 n 
+0000001832 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+1902
+%%EOF

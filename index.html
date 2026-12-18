@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfolio of Aarav Verma — Aspiring Backend Developer skilled in Python, MySQL, JavaScript, HTML5, CSS3, Git/GitHub, and Excel."
+  />
+  <meta
+    name="keywords"
+    content="Backend Developer Portfolio, Python Developer, MySQL, JavaScript, HTML5, CSS3, Software Developer"
+  />
+  <meta name="author" content="Aarav Verma" />
+  <meta property="og:title" content="Aarav Verma | Aspiring Backend Developer" />
+  <meta
+    property="og:description"
+    content="Personal developer portfolio showcasing backend projects, database architecture, technical skills, and resume."
+  />
+  <meta property="og:type" content="website" />
+  <title>Aarav Verma | Aspiring Backend Developer</title>
+
+  <!-- Modern typography with graceful system fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Accessibility: Skip to main content -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Ambient background glow orbs -->
+  <div class="bg-orb bg-orb--purple" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb--blue" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       1. NAVIGATION BAR
+       ========================================================= -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <!-- Customize: Personal logo / name -->
+      <a href="#home" class="nav__logo" aria-label="Aarav Verma Home">
+        <span class="nav__logo-mark" aria-hidden="true">AV</span>
+        <span class="nav__logo-text">Aarav<span class="accent-dot">.</span>dev</span>
+      </a>
+
+      <ul class="nav__menu" id="nav-menu">
+        <li class="nav__item">
+          <a href="#home" class="nav__link active-link">Home</a>
+        </li>
+        <li class="nav__item">
+          <a href="#about" class="nav__link">About</a>
+        </li>
+        <li class="nav__item">
+          <a href="#skills" class="nav__link">Skills</a>
+        </li>
+        <li class="nav__item">
+          <a href="#projects" class="nav__link">Projects</a>
+        </li>
+        <li class="nav__item">
+          <a href="#resume" class="nav__link">Resume</a>
+        </li>
+        <li class="nav__item">
+          <a href="#contact" class="nav__link">Contact</a>
+        </li>
+      </ul>
+
+      <div class="nav__actions">
+        <!-- Dark / Light theme toggle -->
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+          title="Toggle Dark / Light mode"
+        >
+          <svg class="icon icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"></path>
+          </svg>
+        </button>
+
+        <!-- Mobile hamburger toggle -->
+        <button
+          type="button"
+          class="icon-btn nav__toggle"
+          id="nav-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          <span class="hamburger" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         2. HERO SECTION
+         ========================================================= -->
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <div class="container hero__container">
+        <div class="hero__content reveal">
+          <div class="status-pill">
+            <span class="status-pill__dot" aria-hidden="true"></span>
+            <span>Open to Backend &amp; Software Developer Roles</span>
+          </div>
+
+          <!-- Customize: Replace "Aarav Verma" with your name -->
+          <h1 class="hero__title" id="hero-title">
+            Hi, I'm <span class="gradient-text">Aarav Verma</span>
+          </h1>
+
+          <p class="hero__role">
+            <span class="hero__role-static">Aspiring Backend Developer</span>
+            <span class="hero__role-divider" aria-hidden="true">·</span>
+            <span class="typed-wrapper">
+              <span id="typed-text" class="typed-text"></span>
+              <span class="typed-cursor" aria-hidden="true">|</span>
+            </span>
+          </p>
+
+          <p class="hero__description">
+            I design reliable server-side logic, structured MySQL databases, and
+            clean web interfaces. Passionate about writing maintainable Python and
+            JavaScript code that powers fast, scalable applications.
+          </p>
+
+          <div class="hero__cta">
+            <a
+              href="resume/resume.pdf"
+              download="Aarav_Verma_Resume.pdf"
+              class="btn btn--primary"
+            >
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+
+            <a href="#contact" class="btn btn--glass">
+              <span>Contact Me</span>
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+
+          <!-- Social links -->
+          <div class="social-row" aria-label="Social media links">
+            <a
+              href="https://github.com/aaravverma"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+              aria-label="GitHub profile"
+              title="GitHub"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+            </a>
+
+            <a
+              href="https://linkedin.com/in/aaravverma"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+              aria-label="LinkedIn profile"
+              title="LinkedIn"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+            </a>
+
+            <a
+              href="mailto:aarav.verma@example.com"
+              class="social-link"
+              aria-label="Send email"
+              title="Email"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </a>
+
+            <a
+              href="https://x.com/aaravverma_dev"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+              aria-label="X (Twitter) profile"
+              title="X / Twitter"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Profile Visual -->
+        <div class="hero__visual reveal">
+          <div class="profile-frame glass-card">
+            <div class="profile-frame__ring" aria-hidden="true"></div>
+            <img
+              src="images/profile.jpg"
+              alt="Portrait of Aarav Verma, Aspiring Backend Developer"
+              class="profile-frame__img"
+              width="420"
+              height="420"
+            />
+            <div class="profile-badge glass-card">
+              <span class="profile-badge__label">Core Stack</span>
+              <span class="profile-badge__value">Python · MySQL · JS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle Hero Highlights Strip -->
+      <div class="container hero__stats reveal">
+        <div class="stat-card glass-card">
+          <span class="stat-card__value">4+</span>
+          <span class="stat-card__label">Backend &amp; Data Projects</span>
+        </div>
+        <div class="stat-card glass-card">
+          <span class="stat-card__value">7</span>
+          <span class="stat-card__label">Core Technologies</span>
+        </div>
+        <div class="stat-card glass-card">
+          <span class="stat-card__value">8.7</span>
+          <span class="stat-card__label">B.Tech CS CGPA</span>
+        </div>
+        <div class="stat-card glass-card">
+          <span class="stat-card__value">100%</span>
+          <span class="stat-card__label">Git-Tracked Workflows</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. ABOUT ME SECTION
+         ========================================================= -->
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">01 / About Me</span>
+          <h2 class="section__title" id="about-title">
+            Engineering clean logic behind <span class="gradient-text">modern software</span>
+          </h2>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__intro glass-card reveal">
+            <h3 class="about__subtitle">Professional Introduction</h3>
+            <p>
+              I am a Computer Science undergraduate with a strong focus on backend
+              development, relational database design, and structured problem solving.
+              I enjoy turning complex business rules into clean Python scripts,
+              normalized MySQL schemas, and intuitive web interfaces.
+            </p>
+            <p>
+              With hands-on experience spanning Python, MySQL, HTML5, CSS3,
+              JavaScript, Git/GitHub, and Excel data analysis, I bridge the gap
+              between raw data storage and polished user-facing applications.
+            </p>
+
+            <!-- Terminal-inspired developer snippet -->
+            <div class="code-card" aria-label="Developer summary snippet">
+              <div class="code-card__header">
+                <span class="dot dot--red"></span>
+                <span class="dot dot--yellow"></span>
+                <span class="dot dot--green"></span>
+                <span class="code-card__file">developer_profile.json</span>
+              </div>
+              <pre class="code-card__body"><code>{
+  "role": "Aspiring Backend Developer",
+  "primary_focus": ["REST APIs", "MySQL", "Python"],
+  "version_control": "Git & GitHub",
+  "location": "Bengaluru, India",
+  "ready_to_collaborate": true
+}</code></pre>
+            </div>
+          </div>
+
+          <div class="about__cards">
+            <article class="info-card glass-card reveal">
+              <div class="info-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="info-card__title">Educational Qualification</h3>
+                <p class="info-card__text">
+                  Pursuing a <strong>B.Tech in Computer Science &amp; Engineering</strong>
+                  (2022–2026) with strong academic foundations in Data Structures,
+                  Algorithms, Database Management Systems, and Operating Systems.
+                </p>
+              </div>
+            </article>
+
+            <article class="info-card glass-card reveal">
+              <div class="info-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <circle cx="12" cy="12" r="6"></circle>
+                  <circle cx="12" cy="12" r="2"></circle>
+                </svg>
+              </div>
+              <div>
+                <h3 class="info-card__title">Career Goals</h3>
+                <p class="info-card__text">
+                  Seeking an entry-level Backend or Software Developer role where I
+                  can architect scalable APIs, optimize SQL queries, and contribute
+                  to production systems within an engineering-driven team.
+                </p>
+              </div>
+            </article>
+
+            <article class="info-card glass-card reveal">
+              <div class="info-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+              </div>
+              <div>
+                <h3 class="info-card__title">Personal Interests</h3>
+                <p class="info-card__text">
+                  Exploring system design patterns, automating repetitive workflows
+                  with Python, solving algorithmic challenges, technical blogging,
+                  and analyzing open datasets in Excel.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. TECHNICAL SKILLS SECTION
+         ========================================================= -->
+    <section class="skills section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">02 / Technical Skills</span>
+          <h2 class="section__title" id="skills-title">
+            Core technologies &amp; <span class="gradient-text">proficiency</span>
+          </h2>
+          <p class="section__subtitle">
+            A balanced toolkit combining backend engineering, database management,
+            web fundamentals, and structured data analysis.
+          </p>
+        </div>
+
+        <div class="skills__grid">
+          <!-- Skill 1: Python -->
+          <article class="skill-card glass-card reveal" data-skill-level="90">
+            <div class="skill-card__top">
+              <div class="skill-card__badge">PY</div>
+              <div class="skill-card__meta">
+                <h3 class="skill-card__name">Python</h3>
+                <span class="skill-card__category">Backend &amp; Automation</span>
+              </div>
+              <span class="skill-card__percent">90%</span>
+            </div>
+            <p class="skill-card__desc">
+              OOP, REST API scripting, file &amp; CSV automation, and clean modular architecture.
+            </p>
+            <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="Python proficiency 90%">
+              <div class="progress-bar__fill"></div>
+            </div>
+          </article>
+
+          <!-- Skill 2: MySQL -->
+          <article class="skill-card glass-card reveal" data-skill-level="86">
+            <div class="skill-card__top">
+              <div class="skill-card__badge">SQL</div>
+              <div class="skill-card__meta">
+                <h3 class="skill-card__name">MySQL</h3>
+                <span class="skill-card__category">Relational Database</span>
+              </div>
+              <span class="skill-card__percent">86%</span>
+            </div>
+            <p class="skill-card__desc">
+              Schema normalization, complex JOINs, indexing, stored procedures, and ACID queries.
+            </p>
+            <div class="progress-bar" role="progressbar" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100" aria-label="MySQL proficiency 86%">
+              <div class="progress-bar__fill"></div>
+            </div>
+          </article>
+
+          <!-- Skill 3: JavaScript -->
+          <article class="skill-card glass-card reveal" data-skill-level="85">
+            <div class="skill-card__top">
+              <div class="skill-card__badge">JS</div>
+              <div class="skill-card__meta">
+                <h3 class="skill-card__name">JavaScript</h3>
+                <span class="skill-card__category">ES6+ &amp; DOM Logic</span>
+              </div>
+              <span class="skill-card__percent">85%</span>
+            </div>
+            <p class="skill-card__desc">
+              Async/await, Fetch API integration, state management, and interactive client validation.
+            </p>
+            <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="JavaScript proficiency 85%">
+              <div class="progress-bar__fill"></div>
+            </div>
+          </article>
+
+          <!-- Skill 4: HTML5 -->
+          <article class="skill-card glass-card reveal" data-skill-level="92">
+            <div class="skill-card__top">
+              <div class="skill-card__badge">H5</div>
+              <div class="skill-card__meta">
+                <h3 class="skill-card__name">HTML5</h3>
+                <span class="skill-card__category">Semantic Markup</span>
+              </div>
+              <span class="skill-card__percent">92%</span>
+            </div>
+            <p class="skill-card__desc">
+              Accessible landmarks, SEO-structured documents, ARIA patterns, and forms.
+            </p>
+            <div class="progress-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" aria-label="HTML5 proficiency 92%">
+              <div class="progress-bar__fill"></div>
+            </div>
+          </article>
+
+          <!-- Skill 5: CSS3 -->
+          <article class="skill-card glass-card reveal" data-skill-level="88">
+            <div class="skill-card__top">
+              <div class="skill-card__badge">CSS</div>
+              <div class="skill-card__meta">
+                <h3 class="skill-card__name">CSS3</h3>
+                <span class="skill-card__category">Modern Layouts &amp; UI</span>
+              </div>
+              <span class="skill-card__percent">88%</span>
+            </div>
+            <p class="skill-card__desc">
+              Flexbox, CSS Grid, custom properties, glassmorphism, and responsive media queries.
+            </p>
+            <div class="progress-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="CSS3 proficiency 88%">
+              <div class="progress-bar__fill"></div>
+            </div>
+          </article>
+
+          <!-- Skill 6: Git and GitHub -->
+          <article class="skill-card glass-card reveal" data-skill-level="88">
+            <div class="skill-card__top">
+              <div class="skill-card__badge">GIT</div>
+              <div class="skill-card__meta">
+                <h3 class="skill-card__name">Git and GitHub</h3>
+                <span class="skill-card__category">Version Control</span>
+              </div>
+              <span class="skill-card__percent">88%</span>
+            </div>
+            <p class="skill-card__desc">
+              Branching workflows, pull requests, conflict resolution, and clean commit history.
+            </p>
+            <div class="progress-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="Git and GitHub proficiency 88%">
+              <div class="progress-bar__fill"></div>
+            </div>
+          </article>
+
+          <!-- Skill 7: Excel -->
+          <article class="skill-card glass-card reveal" data-skill-level="82">
+            <div class="skill-card__top">
+              <div class="skill-card__badge">XLS</div>
+              <div class="skill-card__meta">
+                <h3 class="skill-card__name">Excel</h3>
+                <span class="skill-card__category">Data Analysis &amp; Reporting</span>
+              </div>
+              <span class="skill-card__percent">82%</span>
+            </div>
+            <p class="skill-card__desc">
+              PivotTables, XLOOKUP, conditional formatting, data cleaning, and CSV reporting pipelines.
+            </p>
+            <div class="progress-bar" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100" aria-label="Excel proficiency 82%">
+              <div class="progress-bar__fill"></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. MY PROJECTS SECTION
+         ========================================================= -->
+    <section class="projects section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">03 / My Projects</span>
+          <h2 class="section__title" id="projects-title">
+            Featured <span class="gradient-text">engineering work</span>
+          </h2>
+          <p class="section__subtitle">
+            Practical projects demonstrating API design, MySQL data modeling,
+            automation, and clean frontend craftsmanship.
+          </p>
+        </div>
+
+        <!-- Project Category Filter -->
+        <div class="filter-tabs reveal" role="tablist" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Projects</button>
+          <button type="button" class="filter-btn" data-filter="backend" role="tab" aria-selected="false">Backend &amp; API</button>
+          <button type="button" class="filter-btn" data-filter="database" role="tab" aria-selected="false">Database &amp; Data</button>
+          <button type="button" class="filter-btn" data-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+        </div>
+
+        <div class="projects__grid">
+          <!-- Project 1 -->
+          <article class="project-card glass-card reveal" data-category="backend database" data-project-id="taskflow">
+            <figure class="project-card__media">
+              <img
+                src="images/project-1.svg"
+                alt="TaskFlow REST API endpoint monitor thumbnail"
+                loading="lazy"
+                width="800"
+                height="500"
+              />
+            </figure>
+            <div class="project-card__body">
+              <h3 class="project-card__title">TaskFlow REST API &amp; Auth Service</h3>
+              <p class="project-card__desc">
+                A modular task-management backend featuring token-based user
+                authentication, role permissions, indexed MySQL task queries, and
+                clean JSON error handling.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>Python</li>
+                <li>MySQL</li>
+                <li>REST API</li>
+                <li>Git</li>
+              </ul>
+              <div class="project-card__actions">
+                <button type="button" class="btn btn--primary btn--sm js-open-demo" data-project="taskflow">
+                  Live Demo
+                </button>
+                <a
+                  href="https://github.com/aaravverma/taskflow-rest-api"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--glass btn--sm"
+                >
+                  GitHub Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card glass-card reveal" data-category="database backend" data-project-id="inventory">
+            <figure class="project-card__media">
+              <img
+                src="images/project-2.svg"
+                alt="Inventory and Sales Analytics Dashboard thumbnail"
+                loading="lazy"
+                width="800"
+                height="500"
+              />
+            </figure>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Inventory &amp; Sales Analytics Pipeline</h3>
+              <p class="project-card__desc">
+                Automated Python ETL pipeline syncing product stock and order
+                records in MySQL, generating Excel-ready KPI summaries and an
+                interactive JavaScript dashboard.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>Python</li>
+                <li>MySQL</li>
+                <li>Excel</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="project-card__actions">
+                <button type="button" class="btn btn--primary btn--sm js-open-demo" data-project="inventory">
+                  Live Demo
+                </button>
+                <a
+                  href="https://github.com/aaravverma/inventory-analytics-mysql"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--glass btn--sm"
+                >
+                  GitHub Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card glass-card reveal" data-category="backend database" data-project-id="shortlink">
+            <figure class="project-card__media">
+              <img
+                src="images/project-3.svg"
+                alt="ShortLink URL Shortener and Click Tracker thumbnail"
+                loading="lazy"
+                width="800"
+                height="500"
+              />
+            </figure>
+            <div class="project-card__body">
+              <h3 class="project-card__title">ShortLink URL Shortener &amp; Tracker</h3>
+              <p class="project-card__desc">
+                High-speed link shortener using Base62 encoding, MySQL B-tree
+                indexing for sub-15ms redirects, and click-event logging for traffic
+                insights.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>Python</li>
+                <li>MySQL</li>
+                <li>HTML5</li>
+                <li>CSS3</li>
+              </ul>
+              <div class="project-card__actions">
+                <button type="button" class="btn btn--primary btn--sm js-open-demo" data-project="shortlink">
+                  Live Demo
+                </button>
+                <a
+                  href="https://github.com/aaravverma/shortlink-engine"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--glass btn--sm"
+                >
+                  GitHub Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card glass-card reveal" data-category="frontend database" data-project-id="expense">
+            <figure class="project-card__media">
+              <img
+                src="images/project-4.svg"
+                alt="Developer Expense and CSV Tracker thumbnail"
+                loading="lazy"
+                width="800"
+                height="500"
+              />
+            </figure>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Developer Expense &amp; CSV Tracker</h3>
+              <p class="project-card__desc">
+                Zero-dependency expense tracker built with semantic HTML5, CSS3
+                Grid, and Vanilla JavaScript featuring local persistence and one-click
+                Excel CSV export.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Excel CSV</li>
+              </ul>
+              <div class="project-card__actions">
+                <button type="button" class="btn btn--primary btn--sm js-open-demo" data-project="expense">
+                  Live Demo
+                </button>
+                <a
+                  href="https://github.com/aaravverma/dev-expense-tracker"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--glass btn--sm"
+                >
+                  GitHub Code
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. EDUCATION SECTION
+         ========================================================= -->
+    <section class="education section" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">04 / Education</span>
+          <h2 class="section__title" id="education-title">
+            Academic <span class="gradient-text">background</span>
+          </h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline__item glass-card reveal">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__header">
+              <div>
+                <h3 class="timeline__degree">
+                  Bachelor of Technology (B.Tech) in Computer Science &amp; Engineering
+                </h3>
+                <p class="timeline__college">National Institute of Technology, Bengaluru</p>
+              </div>
+              <time class="timeline__duration" datetime="2022/2026">2022 – 2026</time>
+            </div>
+            <p class="timeline__meta">
+              <strong>CGPA:</strong> 8.7 / 10.0 &nbsp;·&nbsp; <strong>Focus:</strong> Backend Systems &amp; Database Engineering
+            </p>
+            <p class="timeline__desc">
+              Completed core computer science coursework with hands-on lab projects
+              in relational schema design, server-side Python programming, and
+              version-controlled team software development.
+            </p>
+            <ul class="tech-list" aria-label="Relevant coursework">
+              <li>Data Structures &amp; Algorithms</li>
+              <li>Database Management Systems (MySQL)</li>
+              <li>Operating Systems</li>
+              <li>Computer Networks</li>
+              <li>Object-Oriented Programming</li>
+            </ul>
+          </article>
+
+          <article class="timeline__item glass-card reveal">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__header">
+              <div>
+                <h3 class="timeline__degree">
+                  Higher Secondary Certificate (Class XII) — Science &amp; Mathematics
+                </h3>
+                <p class="timeline__college">Delhi Public Academy</p>
+              </div>
+              <time class="timeline__duration" datetime="2020/2022">2020 – 2022</time>
+            </div>
+            <p class="timeline__meta">
+              <strong>Aggregate:</strong> 94.2% &nbsp;·&nbsp; <strong>Stream:</strong> Physics, Chemistry, Mathematics, Computer Science
+            </p>
+            <p class="timeline__desc">
+              Built early programming proficiency in Python fundamentals, SQL
+              queries, and spreadsheet modeling while leading the school coding club.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. RESUME SECTION
+         ========================================================= -->
+    <section class="resume section" id="resume" aria-labelledby="resume-title">
+      <div class="container">
+        <div class="resume-banner glass-card reveal">
+          <div class="resume-banner__content">
+            <span class="section__tag">05 / Resume</span>
+            <h2 class="section__title" id="resume-title">
+              Ready to contribute to your <span class="gradient-text">backend team</span>
+            </h2>
+            <p class="resume-banner__text">
+              Download my single-page resume for a concise overview of my backend
+              projects, MySQL database experience, Python &amp; JavaScript skillset,
+              and Computer Science academic record.
+            </p>
+            <ul class="resume-highlights">
+              <li>REST API design, input validation, and structured error handling</li>
+              <li>Relational MySQL schema design, indexing, and SQL reporting</li>
+              <li>Clean Git/GitHub branching workflows and technical documentation</li>
+            </ul>
+          </div>
+
+          <div class="resume-banner__actions">
+            <a
+              href="resume/resume.pdf"
+              download="Aarav_Verma_Resume.pdf"
+              class="btn btn--primary"
+            >
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+
+            <button type="button" class="btn btn--glass" id="open-resume-preview">
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+              <span>Quick Preview</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. CONTACT SECTION
+         ========================================================= -->
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">06 / Contact</span>
+          <h2 class="section__title" id="contact-title">
+            Let's build something <span class="gradient-text">reliable together</span>
+          </h2>
+          <p class="section__subtitle">
+            Have an internship, junior backend developer opening, or project idea?
+            Send a message and I'll respond promptly.
+          </p>
+        </div>
+
+        <div class="contact__grid">
+          <!-- Contact Details -->
+          <aside class="contact__info glass-card reveal" aria-label="Contact information">
+            <h3 class="contact__info-title">Direct Channels</h3>
+            <p class="contact__info-text">
+              I'm actively looking for entry-level Backend Developer and Software
+              Engineering opportunities.
+            </p>
+
+            <div class="contact-detail">
+              <span class="contact-detail__label">Email Address</span>
+              <div class="contact-detail__row">
+                <a href="mailto:aarav.verma@example.com" class="contact-detail__value">
+                  aarav.verma@example.com
+                </a>
+                <button
+                  type="button"
+                  class="copy-btn"
+                  id="copy-email-btn"
+                  data-copy="aarav.verma@example.com"
+                  aria-label="Copy email address"
+                >
+                  Copy
+                </button>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <span class="contact-detail__label">Location &amp; Availability</span>
+              <span class="contact-detail__value">Bengaluru, India · Open to Remote &amp; Relocation</span>
+            </div>
+
+            <div class="contact-detail">
+              <span class="contact-detail__label">Connect Online</span>
+              <div class="social-row">
+                <a
+                  href="https://github.com/aaravverma"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-link"
+                  aria-label="GitHub"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                  </svg>
+                </a>
+                <a
+                  href="https://linkedin.com/in/aaravverma"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-link"
+                  aria-label="LinkedIn"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                  </svg>
+                </a>
+                <a
+                  href="https://x.com/aaravverma_dev"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-link"
+                  aria-label="X (Twitter)"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Contact Form -->
+          <form class="contact__form glass-card reveal" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name" class="form-label">Name</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  class="form-input"
+                  placeholder="Jane Doe"
+                  autocomplete="name"
+                  required
+                />
+                <span class="form-error" id="error-name" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email" class="form-label">Email</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  class="form-input"
+                  placeholder="jane@company.com"
+                  autocomplete="email"
+                  required
+                />
+                <span class="form-error" id="error-email" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-subject" class="form-label">Subject</label>
+              <input
+                type="text"
+                id="contact-subject"
+                name="subject"
+                class="form-input"
+                placeholder="Backend Developer Role / Project Inquiry"
+                required
+              />
+              <span class="form-error" id="error-subject" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message" class="form-label">Message</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="5"
+                class="form-input form-textarea"
+                placeholder="Tell me about the role, team, or project..."
+                required
+              ></textarea>
+              <span class="form-error" id="error-message" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full" id="submit-btn">
+              <span>Send Message</span>
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       9. FOOTER
+       ========================================================= -->
+  <footer class="footer">
+    <div class="container footer__container">
+      <div class="footer__brand">
+        <a href="#home" class="nav__logo">
+          <span class="nav__logo-mark" aria-hidden="true">AV</span>
+          <span class="nav__logo-text">Aarav<span class="accent-dot">.</span>dev</span>
+        </a>
+        <p class="footer__copy">
+          &copy; <span id="current-year">2026</span> Aarav Verma. Built with HTML5, CSS3 &amp; Vanilla JavaScript.
+        </p>
+      </div>
+
+      <div class="footer__right">
+        <div class="social-row" aria-label="Footer social links">
+          <a href="https://github.com/aaravverma" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+            </svg>
+          </a>
+          <a href="https://linkedin.com/in/aaravverma" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+            </svg>
+          </a>
+          <a href="mailto:aarav.verma@example.com" class="social-link" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+          </a>
+        </div>
+
+        <button type="button" class="btn btn--glass btn--sm js-back-to-top" aria-label="Back to top">
+          <span>Back to Top</span>
+          <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="18 15 12 9 6 15"></polyline>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Button -->
+  <button
+    type="button"
+    class="scroll-top-fab js-back-to-top"
+    id="scroll-top-fab"
+    aria-label="Scroll back to top"
+    title="Back to top"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Interactive Project Demo Modal -->
+  <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog glass-card">
+      <button type="button" class="modal__close icon-btn" data-close-modal aria-label="Close modal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div class="modal__content" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Interactive Resume Preview Modal -->
+  <div class="modal" id="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title" hidden>
+    <div class="modal__backdrop" data-close-resume-modal></div>
+    <div class="modal__dialog glass-card modal__dialog--wide">
+      <button type="button" class="modal__close icon-btn" data-close-resume-modal aria-label="Close resume preview">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div class="resume-preview">
+        <div class="resume-preview__header">
+          <div>
+            <h3 id="resume-modal-title">Aarav Verma — Resume Preview</h3>
+            <p class="resume-preview__sub">Aspiring Backend Developer · Python · MySQL · JavaScript</p>
+          </div>
+          <a href="resume/resume.pdf" download="Aarav_Verma_Resume.pdf" class="btn btn--primary btn--sm">
+            Download PDF
+          </a>
+        </div>
+        <div class="resume-preview__grid">
+          <div>
+            <h4>Professional Summary</h4>
+            <p>
+              Computer Science undergraduate skilled in backend API development,
+              normalized MySQL database design, and clean Vanilla JavaScript /
+              HTML5 / CSS3 interfaces.
+            </p>
+            <h4>Technical Skills</h4>
+            <p>Python, MySQL, JavaScript (ES6+), HTML5, CSS3, Git &amp; GitHub, Microsoft Excel</p>
+          </div>
+          <div>
+            <h4>Key Projects</h4>
+            <ul>
+              <li><strong>TaskFlow REST API:</strong> Token auth &amp; indexed MySQL task endpoints</li>
+              <li><strong>Inventory Analytics Pipeline:</strong> Python ETL + MySQL + Excel KPI reports</li>
+              <li><strong>ShortLink Engine:</strong> Base62 URL hashing &amp; click tracking</li>
+            </ul>
+            <h4>Education</h4>
+            <p>B.Tech in Computer Science &amp; Engineering, NIT Bengaluru (2022–2026) · CGPA 8.7</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Script -->
+  <script src="script.js" defer></script>
+</body>
+</html>
